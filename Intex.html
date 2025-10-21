@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameASG - وجهتك النهائية للألعاب والتقنية</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- زر التبديل بين الوضعين -->
+    <div class="theme-toggle" id="themeToggle">
+        <i class="fas fa-moon"></i>
+    </div>
+
+    <!-- قسم البطل -->
+    <section class="hero">
+        <!-- خيارات الخلفية -->
+        <div class="background-option bg-pattern-1 active" id="bg1"></div>
+        <div class="background-option bg-pattern-2" id="bg2"></div>
+        <div class="background-option bg-pattern-3" id="bg3"></div>
+        
+        <!-- عناصر التحكم في الخلفية -->
+        <div class="bg-controls">
+            <div class="bg-btn active" data-bg="bg1"></div>
+            <div class="bg-btn" data-bg="bg2"></div>
+            <div class="bg-btn" data-bg="bg3"></div>
+        </div>
+        
+        <div class="hero-content">
+            <h1>GameASG: وجهتك النهائية لتجربة ألعاب استثنائية</h1>
+            <p>اكتشف أحدث تجميعات الألعاب وأجهزة الجيمنغ بأسعار تنافسية وخصومات حصرية</p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn">تسوق الآن</a>
+                <a href="#features" class="btn btn-secondary">استكشف الميزات</a>
+            </div>
+            <div class="countdown">
+                <h3>ينتهي العرض خلال:</h3>
+                <div class="timer">
+                    <div class="timer-item">
+                        <div class="timer-value" id="hours">03</div>
+                        <div class="timer-label">ساعات</div>
+                    </div>
+                    <div class="timer-item">
+                        <div class="timer-value" id="minutes">20</div>
+                        <div class="timer-label">دقائق</div>
+                    </div>
+                    <div class="timer-item">
+                        <div class="timer-value" id="seconds">15</div>
+                        <div class="timer-label">ثواني</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم بناء الثقة -->
+    <section class="trust">
+        <div class="container">
+            <h2 class="section-title">لماذا يثق العملاء بـ GameASG؟</h2>
+            <div class="testimonials">
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        "تجربة شراء استثنائية! المنتجات عالية الجودة والتوصيل سريع. فريق الدعم متاح دائمًا للمساعدة."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>عميل GameASG</h4>
+                            <p>عميل مخلص منذ 2022</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        "تجميعات الألعاب المخصصة رائعة! حصلت على الجهاز المثالي الذي يناسب احتياجاتي وميزانيتي."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-gamepad"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>لاعب محترف</h4>
+                            <p>متخصص في ألعاب المنافسة</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        "الضمان والدعم الفني مذهلان! شعرت بالأمان التام مع منتجات GameASG وخدماتها."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>مستخدم محتوى</h4>
+                            <p>منشئ محتوى ألعاب</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="partners">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/NVIDIA_logo.svg" alt="NVIDIA" class="partner-logo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/7/7d/Intel_logo_%282006-2020%29.svg" alt="Intel" class="partner-logo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/7/7d/AMD_Logo.svg" alt="AMD" class="partner-logo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/0/00/PlayStation_logo.svg" alt="PlayStation" class="partner-logo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/f/f9/Xbox_one_logo.svg" alt="Xbox" class="partner-logo">
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الميزات -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title">مزايا GameASG</h2>
+            <div class="features-grid">
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3>شحن سريع</h3>
+                    <p>توصيل سريع لجميع أنحاء المملكة خلال 2-5 أيام عمل مع خيارات شحن متعددة</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>ضمان ممتد</h3>
+                    <p>ضمان شامل يصل إلى 3 سنوات على جميع المنتجات مع دعم فني متاح 24/7</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>تجميع احترافي</h3>
+                    <p>فريق فني محترف لتجميع أجهزة الكمبيوتر واختبارها لضمان الأداء الأمثل</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <h3>تخصيص كامل</h3>
+                    <p>إمكانية تخصيص التجميعات حسب احتياجاتك وميزانيتك مع استشارات مجانية</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-tags"></i>
+                    </div>
+                    <h3>أسعار تنافسية</h3>
+                    <p>أفضل الأسعار مع عروض وخصومات حصرية وعروض تمويل مرنة</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>جودة مضمونة</h3>
+                    <p>منتجات أصلية وموثوقة من أفضل العلامات التجارية العالمية</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم المنتجات -->
+    <section class="products" id="products">
+        <div class="container">
+            <h2 class="section-title">أفضل العروض من GameASG</h2>
+            <div class="products-grid">
+                <div class="product">
+                    <div class="product-image">
+                        <i class="fas fa-desktop"></i>
+                    </div>
+                    <div class="product-content">
+                        <h3>تجميعة GameASG الخارقة</h3>
+                        <p>أداء استثنائي مع RTX 4090 و Intel Core i9-14900K و 64GB RAM</p>
+                        <div class="product-price">
+                            <span class="price">12,499 ر.س</span>
+                            <a href="#" class="btn">اشتري الآن</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="product">
+                    <div class="product-image">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <div class="product-content">
+                        <h3>تجميعة GameASG المتوسطة</h3>
+                        <p>أداء متميز مع RTX 4070 و AMD Ryzen 7 7800X3D و 32GB RAM</p>
+                        <div class="product-price">
+                            <span class="price">7,999 ر.س</span>
+                            <a href="#" class="btn">اشتري الآن</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="product">
+                    <div class="product-image">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <div class="product-content">
+                        <h3>تجميعة GameASG المبتدئة</h3>
+                        <p>أداء رائع للمبتدئين مع RTX 4060 و Intel Core i5 و 16GB RAM</p>
+                        <div class="product-price">
+                            <span class="price">5,499 ر.س</span>
+                            <a href="#" class="btn">اشتري الآن</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="product">
+                    <div class="product-image">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <div class="product-content">
+                        <h3>طقم ملحقات GameASG</h3>
+                        <p>طقم كامل: كيبورد، ماوس، سماعة، وكرسي ألعاب عالي الجودة</p>
+                        <div class="product-price">
+                            <span class="price">2,299 ر.س</span>
+                            <a href="#" class="btn">اشتري الآن</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الأسئلة الشائعة -->
+    <section class="faq">
+        <div class="container">
+            <h2 class="section-title">أسئلة شائعة عن GameASG</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>ما هي مدة الضمان على منتجات GameASG؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>جميع تجميعاتنا تأتي بضمان شامل لمدة 3 سنوات على جميع المكونات، مع دعم فني متاح على مدار الساعة طوال أيام الأسبوع. كما نقدم ضمانًا إضافيًا على بعض المكونات يصل إلى 5 سنوات.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>هل يمكنني تخصيص التجميعة حسب احتياجاتي؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>نعم، نقدم في GameASG خدمة التخصيص الكامل حيث يمكنك اختيار جميع المكونات حسب تفضيلاتك وميزانيتك. فريقنا الفني سيساعدك في اختيار أفضل الخيارات المناسبة لاستخدامك.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>ما هو وقت التوصيل المتوقع؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>مدة التوصيل تتراوح بين 2-5 أيام عمل حسب موقعك داخل المملكة. التجميعات الجاهزة يمكن شحنها خلال 24-48 ساعة. للتجميعات المخصصة، نضيف 1-2 أيام إضافية للتجميع والاختبار.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>هل تقدمون خدمة التجميع الذاتي؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>نعم، يمكنك طلب المكونات فقط دون تجميع، مع توفير دليل تجميع مفصل ودعم فني عبر الهاتف أو الفيديو إذا احتجت المساعدة. كما نقدم خصمًا خاصًا على طلبات المكونات المنفردة.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الاشتراك -->
+    <section class="cta">
+        <div class="container">
+            <h2>جاهز لرفع مستوى تجربة الألعاب لديك؟</h2>
+            <p>انضم إلى آلاف اللاعبين الراضين عن خدمات GameASG واستمتع بأفضل تجربة ألعاب مع عروض حصرية وخدمة مميزة</p>
+            <a href="#" class="btn">ابدأ رحلتك مع GameASG</a>
+        </div>
+    </section>
+
+    <!-- التذييل -->
+    <footer>
+        <div class="container">
+            <div class="footer-logo">GameASG</div>
+            <div class="footer-links">
+                <a href="#">الرئيسية</a>
+                <a href="#features">الميزات</a>
+                <a href="#products">المنتجات</a>
+                <a href="#">الشروط والأحكام</a>
+                <a href="#">اتصل بنا</a>
+            </div>
+            <div class="copyright">
+                &copy; 2024 GameASG. جميع الحقوق محفوظة.
+            </div>
+        </div>
+    </footer>
+
+    <!-- نافذة الخروج -->
+    <div class="exit-popup" id="exitPopup">
+        <div class="popup-content">
+            <button class="close-popup" id="closePopup">&times;</button>
+            <h2>لا تذهب بعد!</h2>
+            <p>احصل على خصم حصري 15% على أول طلبية لك من GameASG</p>
+            <div class="discount-code">GAMEASG15</div>
+            <p>استخدم هذا الكود عند الدفع لتحصل على الخصم</p>
+            <a href="#" class="btn">استخدم الخصم الآن</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
